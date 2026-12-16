@@ -7,5 +7,7 @@
     "night": null
   },
   "published": {},
-  "preview_warned": true
+  "preview_warned": true,
+  "render_kicks": 1,
+  "render_kick_at": "2026-12-16T15:11:48-05:00"
 }
